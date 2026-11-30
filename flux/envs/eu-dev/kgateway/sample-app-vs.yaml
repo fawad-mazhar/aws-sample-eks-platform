@@ -22,5 +22,5 @@ spec:
         routeAction:
           single:
             upstream:
-              name: sample-app-fastapi-service-80
+              name: apps-demo-fastapi-service-80
               namespace: gateway-system

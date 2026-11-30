@@ -47,7 +47,7 @@ spec:
             - -c
             - |
               set -eu
-              NS=garage
+              NS=object-storage
               PODS="garage-0 garage-1 garage-2"
 
               # The garage image is FROM scratch: the binary lives at /garage
